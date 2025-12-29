@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+whisper
+torch
+yt-dlp
+numpy
+googletrans==4.0.0rc1
+nltk
+psutil
+pydantic
